@@ -228,18 +228,18 @@ public struct IncrementalSlider: View {
         .onTapGesture(count: 2) {
             update(value: defaultValue)
         }
-        .accessibilityLabel("Incremental Slider")
-        .accessibilityValue("\(Int(relativeValue * 100))%")
-        .accessibilityAction(named: "Reset to Default") {
+        .accessibilityLabel(Text("Incremental Slider", bundle: .module))
+        .accessibilityValue(Text(verbatim: "\(Int(relativeValue * 100))%"))
+        .accessibilityAction(named: Text("Reset to Default", bundle: .module)) {
             update(value: defaultValue)
         }
-        .accessibilityAction(named: "Set to Minimum") {
+        .accessibilityAction(named: Text("Set to Minimum", bundle: .module)) {
             update(value: 0.0)
         }
-        .accessibilityAction(named: "Set to Maximum") {
+        .accessibilityAction(named: Text("Set to Maximum", bundle: .module)) {
             update(value: 1.0)
         }
-        .accessibilityAction(named: "Set to Zero") {
+        .accessibilityAction(named: Text("Set to Zero", bundle: .module)) {
             update(value: relativeZero)
         }
     }

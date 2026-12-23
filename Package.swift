@@ -4,6 +4,7 @@ import PackageDescription
 
 let package = Package(
     name: "Sliders",
+    defaultLocalization: "en",
     platforms: [
         .iOS(.v17),
         .macOS(.v15),
@@ -22,7 +23,7 @@ let package = Package(
             name: "Sliders",
             dependencies: [
                 "MultiViews",
-            ]
-        ),
+            ],
+            resources: [.process("Localizable.xcstrings")]),
     ]
 )

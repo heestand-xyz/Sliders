@@ -80,7 +80,7 @@ public struct CircleSliderButton: View {
             isHovering = active
         }
         .padding(-8)
-        .accessibilityLabel("Circle Slider")
+        .accessibilityLabel(Text("Circle Slider", bundle: .module))
     }
     
     private var dragGesture: some Gesture {
